@@ -1,0 +1,4 @@
+.vscode
+debug
+*.map
+*/build/main.cpp
